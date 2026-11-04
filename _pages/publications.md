@@ -15,7 +15,9 @@ layout: single
 
 ## List of Publications
 
-*Venue rankings*: conferences follow [ICORE 2026](https://portal.core.edu.au/conf-ranks/) (🥇A*, 🥈A, 🥉B, 🎖C); journal quartiles follow the [SCImago Journal Rank 2025](https://www.scimagojr.com/) best-quartile classification (🥇Q1, 🥈Q2, 🥉Q3, 🎖Q4).
+*Venue rankings*: 
+- conferences follow [ICORE 2026](https://portal.core.edu.au/conf-ranks/) (🥇A*, 🥈A, 🥉B, 🎖C); 
+- journals follow [SCImago Journal Rank 2025](https://www.scimagojr.com/) best-quartile (🥇Q1, 🥈Q2, 🥉Q3, 🎖Q4).
 
 
 ### 2027
