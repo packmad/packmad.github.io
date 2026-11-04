@@ -15,16 +15,20 @@ layout: single
 
 ## List of Publications
 
-*Venue rankings*: conferences follow [ICORE 2026](https://portal.core.edu.au/conf-ranks/) (A*, A, B, C); journal quartiles follow the [SCImago Journal Rank 2025](https://www.scimagojr.com/) best-quartile classification (Q1–Q4).
+*Venue rankings*: conferences follow [ICORE 2026](https://portal.core.edu.au/conf-ranks/) (🥇A*, 🥈A, 🥉B, 🎖C); journal quartiles follow the [SCImago Journal Rank 2025](https://www.scimagojr.com/) best-quartile classification (🥇Q1, 🥈Q2, 🥉Q3, 🎖Q4).
 
 
-### 2026
+### 2027
 
 + **A hybrid static-dynamic analysis for identifying BYOVD vulnerabilities** \
 A. Monzani, A. Parata, D. Netti, A. Romaniello, A. Oliveri, *S. Aonzo*, D. Balzarotti, A. Lanzi \
 Computers & Security (COSE)
   + 🥇 Q1 journal
-  + [[PDF]](/assets/pdf/monzani2026hybrid.pdf) [[BibTeX]](/assets/bib/monzani2026hybrid.bib)
+  + [[PDF]](https://doi.org/10.1016/j.cose.2026.105194) [[BibTeX]](/assets/bib/monzani2027hybrid.bib)
+
+
+### 2026
+
 
 + **Beyond Isolated Phishing Emails: Discovering Hidden Campaign Relationships with MCDA** \
 E. Boulila, M. Dacier, S. P. V. Peroumal, N. Veys, *S. Aonzo* \
