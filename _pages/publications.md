@@ -16,11 +16,17 @@ layout: single
 ## List of Publications
 
 *Venue rankings*: 
-- conferences follow [ICORE 2026](https://portal.core.edu.au/conf-ranks/) (🥇A*, 🥈A, 🥉B, 🎖C); 
-- journals follow [SCImago Journal Rank 2025](https://www.scimagojr.com/) best-quartile (🥇Q1, 🥈Q2, 🥉Q3, 🎖Q4).
+- conferences follow [ICORE 2026](https://portal.core.edu.au/conf-ranks/) (🥇A*, 🥈A, 🥉B, C); 
+- journals follow [SCImago Journal Rank 2025](https://www.scimagojr.com/) best-quartile (🥇Q1, 🥈Q2, 🥉Q3, Q4).
 
 
 ### 2027
+
++ **Under the Radar: Effectiveness and Prevalence of Action- and Origin-Hiding Evasion Techniques in Windows Malware** \
+S. De Rosa, A. Oliveri, G. Lagorio, J. Caballero, D. Balzarotti, *S. Aonzo* \
+USENIX Security Symposium, 2027  
+  + 🥇 A* conference 
+  + [[PDF]]() [[BibTeX]]()
 
 + **A hybrid static-dynamic analysis for identifying BYOVD vulnerabilities** \
 A. Monzani, A. Parata, D. Netti, A. Romaniello, A. Oliveri, *S. Aonzo*, D. Balzarotti, A. Lanzi \
@@ -35,7 +41,7 @@ Computers & Security (COSE)
 + **Beyond Isolated Phishing Emails: Discovering Hidden Campaign Relationships with MCDA** \
 E. Boulila, M. Dacier, S. P. V. Peroumal, N. Veys, *S. Aonzo* \
 International Conference on Information and Communications Security (ICICS), 2026
-  + 🎖 C conference
+  + C conference
   + [[PDF]](https://hal.science/hal-05681185/document) [[BibTeX]](/assets/bib/boulila2026beyond.bib)
 
 + **SoK: Systematization, Detection, and Hunting of Windows Malware Persistence Techniques** \
@@ -130,7 +136,7 @@ IEEE European Symposium on Security and Privacy (EUROS&P), 2023
 
 + **Humans vs. Machines in Malware Classification** \
 *S. Aonzo*, Y. Han, A. Mantovani, D. Balzarotti \
-USENIX Security Symposium (USENIX-Security), 2023 
+USENIX Security Symposium, 2023 
   + 🥇 A* conference
   + [[PDF]](https://www.usenix.org/system/files/usenixsecurity23-aonzo.pdf) [[BibTeX]](/assets/bib/aonzo2023humans.bib) [[Slides]](https://docs.google.com/presentation/d/1pArIOq3WgUUusjDtFK9ntaGbeiUUbzmCuHxEe2lTaG4/edit?usp=sharing) [[Video]](https://youtu.be/atK2jQvebqE?si=tC6am18IxoyZSBpj)
 
@@ -138,7 +144,7 @@ USENIX Security Symposium (USENIX-Security), 2023
 
 + **RE-Mind: a First Look Inside the Mind of a Reverse Engineer** \
 A. Mantovani, *S. Aonzo*, Y. Fratantonio, D. Balzarotti \
-USENIX Security Symposium (USENIX-Security), 2022 
+USENIX Security Symposium, 2022 
   + 🥇 A* conference
   + [[PDF]](https://www.usenix.org/system/files/sec22-mantovani.pdf) [[BibTeX]](/assets/bib/mantovani2022remind.bib) [[Slides]](https://docs.google.com/presentation/d/1oJWV0oNEKpdzyCCvK2NbRl0LPvMiJHhZOfETeIXu0wA/edit?usp=sharing) [[Video]](https://www.youtube.com/watch?v=n7mVyF5hplI)
 
@@ -200,7 +206,7 @@ ACM Conference on Computer and Communications Security (CCS), 2018
 + **RmPerm: a Tool for Android Permissions Removal** \
 *S. Aonzo*, G. Lagorio, A. Merlo \
 International Conference on Security and Cryptography (SECRYPT), 2017
-  + 🎖 C conference 
+  + C conference 
   + [[PDF]](/assets/pdf/RmPerm_a_Tool_for_Android_Permissions_Removal.pdf) [[BibTeX]](/assets/bib/aonzo2017rmperm.bib)
   + Website: [https://github.com/RmPerm](https://github.com/packmad/RmPerm)
 
